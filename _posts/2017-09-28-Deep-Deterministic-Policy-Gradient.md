@@ -18,7 +18,7 @@ While the DQN algorithm is able to learn good policies in environments with high
 3. Discretization wastes info about the structure of action space
 
 **The Approach**
-Directly builds on the [Deterministic Policy Gradients](http://proceedings.mlr.press/v32/silver14.pdf) work presented by Silver et al. in 2014, by modifying it in much the same way as DQN modified Q-learning. This allows DPG to work with neural network function approximators, allowing large observation and action spaces. The modifications introduced are:
+Directly builds on the [Deterministic Policy Gradients](https://proceedings.mlr.press/v32/silver14.pdf) work presented by Silver et al. in 2014, by modifying it in much the same way as DQN modified Q-learning. This allows DPG to work with neural network function approximators, allowing large observation and action spaces. The modifications introduced are:
 1. Replay buffer: At each timestep, the experience tuple $$s_{t},a_{t},r_{t},s_{t+1}$$ is stored in the replay memory. The actor and critic are updated by sampling a minibatch uniformly from the buffer. This allows the samples used in each update to be somewhat independent, which is essential to the success of our optimization algorithms.
 2. Soft target network updates: The Q-network used to calculate target value is updated separately to stabilise learning. Rather than copying the weights directly every few steps, the target network weights $$ \theta' $$ are made to slowly track the learned network $$\theta $$ : $$\theta' = \tau \theta + (1-\tau ) \theta' $$ with $$ \tau << 1$$
 3. Batch Normalization: Normalizing each dimension across a minibatch to have zero mean and unit variance helps network learn effectively and eases hyperparameter tuning.
@@ -28,5 +28,5 @@ Directly builds on the [Deterministic Policy Gradients](http://proceedings.mlr.p
 1. Experiments were done on physical environments simulated in MuJoCo, with actions being the torques applied to actuated joints.
 2. Ablation studies confirmed the necessity of target networks and batch normalization.
 3. Surprisingly, learning from pixels was often as fast as learning using a low dimensional state descriptor; and often outperformed planning based solvers like iLQG which have full access to the underlying model and its derivatives.
-4. Learning on the racing game, [Torcs](http://torcs.sourceforge.net/) was better than prior work but still not very stable.
+4. Learning on the racing game, [Torcs](https://torcs.sourceforge.net/) was better than prior work but still not very stable.
 
