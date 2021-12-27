@@ -90,8 +90,11 @@ author:
   avatar           : "/assets/images/profile.jpg"
   bio              : "Machine Learning Engineer at Nuro"
   location         : "California"
-  email            : "hello@agakshat.com"
+  email            :
   links:
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope-square"
+      url: "hello@agakshat.com"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://linkedin.com/in/agakshat"
