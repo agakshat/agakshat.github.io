@@ -2,7 +2,3 @@
 main:
   - title: "About Me"
     url: /
-  - title: "Code"
-    url: https://github.com/agakshat
-  - title: "Blog"
-    url: /blog/
