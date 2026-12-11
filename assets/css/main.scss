@@ -6,3 +6,45 @@
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
+
+/* Custom tweaks */
+.author__avatar img {
+  max-width: 170px;
+  border-radius: 50%;
+}
+
+@media (max-width: 63.9375em) {
+  .author__avatar img {
+    max-width: 84px;
+  }
+}
+
+.page__content {
+  line-height: 1.7;
+
+  p {
+    margin-bottom: 1.15em;
+  }
+
+  h2 {
+    margin-top: 1.6em;
+    padding-bottom: 0.35em;
+    border-bottom: 1px solid $border-color;
+  }
+
+  ul li {
+    margin-bottom: 0.55em;
+  }
+
+  a {
+    text-underline-offset: 0.15em;
+  }
+}
+
+.author__bio {
+  line-height: 1.5;
+}
+
+.author__urls li {
+  margin-bottom: 0.35em;
+}

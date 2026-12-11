@@ -20,7 +20,7 @@ title                    : "Akshat Agarwal"
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "Akshat Agarwal"
-description              : "Personal webpage of Akshat Agarwal"
+description              : "Akshat Agarwal is a research scientist at Meta Superintelligence Labs working on post-training for the Muse family of models."
 url                      : "https://agakshat.com"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "agakshat/agakshat.github.io"
@@ -88,7 +88,7 @@ analytics:
 author:
   name             : "Akshat Agarwal"
   avatar           : "/assets/images/profile.jpg"
-  bio              : "Machine Learning Engineer at Nuro"
+  bio              : "Research Scientist at Meta Superintelligence Labs"
   location         : "California"
   email            :
   links:
@@ -98,6 +98,12 @@ author:
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://linkedin.com/in/agakshat"
+    - label: "Google Scholar"
+      icon: "fas fa-fw fa-graduation-cap"
+      url: "https://scholar.google.com/citations?user=0NCZTIgAAAAJ&hl=en"
+    - label: "OpenReview"
+      icon: "fas fa-fw fa-file-alt"
+      url: "https://openreview.net/profile?id=~Akshat_Agarwal1"
     - label: "Twitter"
       icon: "fab fa-fw fa-twitter-square"
       url: "https://twitter.com/agakshat7"
@@ -241,6 +247,7 @@ defaults:
     values:
       layout: single
       author_profile: true
+      show_date: true
       related: true
   # _pages
   - scope:

@@ -2,17 +2,3 @@
 main:
   - title: "About Me"
     url: /
-  - title: "Projects"
-    url: /projects/
-  - title: "Code"
-    url: https://github.com/agakshat
-  - title: "Papers"
-    url: /#papers
-  - title: "Blog"
-    url: /blog/
-  - title: "CV"
-    url: /assets/documents/Akshat_CV.pdf
-  # - title: "Sample Collections"
-  #   url: /collection-archive/
-  # - title: "Sitemap"
-  #   url: /sitemap/
